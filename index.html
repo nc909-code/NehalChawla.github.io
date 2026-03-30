@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nehal Chawla — Portfolio</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav class="nav" id="nav">
+    <div class="nav__logo">NC</div>
+    <ul class="nav__links">
+      <li><a href="#about">About</a></li>
+      <li><a href="#experience">Experience</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <button class="nav__toggle" id="navToggle" aria-label="Toggle menu">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero" id="hero">
+    <div class="hero__bg-text">NC</div>
+    <div class="hero__image-wrap">
+      <img src="Rutgers.jpg" alt="Rutgers Business School" class="hero__image" />
+      <div class="hero__image-overlay"></div>
+    </div>
+    <div class="hero__content">
+      <p class="hero__eyebrow reveal">Future Business Leader</p>
+      <h1 class="hero__name reveal delay-1">Nehal<br /><em>Chawla</em></h1>
+      <p class="hero__tagline reveal delay-2">
+        Business student at Rutgers · Financial analyst · Entrepreneur in the making
+      </p>
+      <div class="hero__cta reveal delay-3">
+        <a href="#experience" class="btn btn--primary">View My Work</a>
+        <a href="#contact" class="btn btn--ghost">Get in Touch</a>
+      </div>
+    </div>
+    <div class="hero__scroll-hint reveal delay-4">
+      <span>Scroll</span>
+      <div class="hero__scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="about section" id="about">
+    <div class="container">
+      <div class="section-label">01 — About</div>
+      <div class="about__grid">
+        <div class="about__text">
+          <h2 class="section-title reveal">Driven by curiosity,<br /><em>guided by ambition.</em></h2>
+          <p class="reveal delay-1">
+            I'm a Business student at Rutgers Business School (Class of 2027), passionate about finance, entrepreneurship, and the intersection of strategy and markets. My experiences — from a financial analyst internship at Hexaware to founding roles in business clubs — have shaped a well-rounded perspective on what it takes to build something that lasts.
+          </p>
+          <p class="reveal delay-2">
+            Outside the classroom, you'll find me trading stocks, playing guitar, or hunting for the next great sneaker deal. I believe the best business ideas come from living a curious, well-rounded life.
+          </p>
+          <div class="about__edu reveal delay-3">
+            <div class="about__edu-badge">
+              <div class="badge-icon">🎓</div>
+              <div>
+                <strong>Rutgers Business School</strong>
+                <span>New Brunswick, NJ · Graduating May 2027</span>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="about__stats reveal delay-2">
+          <div class="stat-card">
+            <div class="stat-card__num">3+</div>
+            <div class="stat-card__label">Years of Professional Experience</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-card__num">5+</div>
+            <div class="stat-card__label">Relevant Business Courses Completed</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-card__num">🥉</div>
+            <div class="stat-card__label">TKD Rutgers — Sparring &amp; Forms</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-card__num">∞</div>
+            <div class="stat-card__label">Ambition</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- EXPERIENCE -->
+  <section class="experience section" id="experience">
+    <div class="container">
+      <div class="section-label">02 — Experience</div>
+      <h2 class="section-title reveal">Where I've been,<br /><em>what I've built.</em></h2>
+
+      <div class="timeline">
+
+        <div class="timeline__item reveal">
+          <div class="timeline__dot"></div>
+          <div class="timeline__date">Jun 2024 – Aug 2024</div>
+          <div class="timeline__card">
+            <div class="timeline__role">Financial Analyst Intern</div>
+            <div class="timeline__company">Hexaware Technologies · Edison, NJ</div>
+            <ul>
+              <li>Analyzed financial data, built models, and prepared reports supporting investment decisions and strategic planning</li>
+              <li>Conducted market research on industry trends, competitor performance, and economic conditions</li>
+              <li>Recommended investment opportunities and portfolio strategies based on risk assessment and expected returns</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="timeline__item reveal delay-1">
+          <div class="timeline__dot"></div>
+          <div class="timeline__date">Sep 2022 – Sep 2023</div>
+          <div class="timeline__card">
+            <div class="timeline__role">Youth Tutor</div>
+            <div class="timeline__company">Independent Educator · South Brunswick, NJ</div>
+            <ul>
+              <li>Provided academic support, mentorship, and personalized guidance across multiple subjects</li>
+              <li>Helped students improve understanding, confidence, and measurable performance</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="timeline__item reveal delay-2">
+          <div class="timeline__dot"></div>
+          <div class="timeline__date">Jul 2021 – May 2023</div>
+          <div class="timeline__card">
+            <div class="timeline__role">Lifeguard</div>
+            <div class="timeline__company">Candlewood Management · Howell Township, NJ</div>
+            <ul>
+              <li>Maintained safe swimming environments and ensured sanitary pool conditions</li>
+              <li>Earned official lifeguard certification</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="timeline__item reveal delay-3">
+          <div class="timeline__dot"></div>
+          <div class="timeline__date">Sep 2019 – Jun 2022</div>
+          <div class="timeline__card">
+            <div class="timeline__role">Club Member</div>
+            <div class="timeline__company">Future Business Leaders of America · South Brunswick, NJ</div>
+            <ul>
+              <li>Delivered presentations on career pathways in business to peers</li>
+              <li>Developed early skills in leadership, public speaking, and professional communication through workshops and competitions</li>
+            </ul>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section class="skills section" id="skills">
+    <div class="container">
+      <div class="section-label">03 — Skills &amp; Interests</div>
+      <h2 class="section-title reveal">What I bring<br /><em>to the table.</em></h2>
+
+      <div class="skills__grid">
+        <div class="skill-group reveal">
+          <h3>Professional Skills</h3>
+          <div class="skill-tags">
+            <span class="tag tag--primary">Stock Investing</span>
+            <span class="tag tag--primary">Financial Modeling</span>
+            <span class="tag tag--primary">Market Research</span>
+            <span class="tag tag--primary">Microsoft Office Suite</span>
+            <span class="tag tag--primary">Java</span>
+            <span class="tag tag--primary">Presentations</span>
+            <span class="tag tag--primary">Teamwork &amp; Leadership</span>
+          </div>
+        </div>
+
+        <div class="skill-group reveal delay-1">
+          <h3>Coursework</h3>
+          <div class="skill-tags">
+            <span class="tag">Corporate Finance</span>
+            <span class="tag">Financial Management</span>
+            <span class="tag">AP Macroeconomics</span>
+            <span class="tag">AP Microeconomics</span>
+            <span class="tag">Introduction to Marketing</span>
+            <span class="tag">Business &amp; Criminal Law</span>
+            <span class="tag">Ethics in Business</span>
+            <span class="tag">Accounting I &amp; II</span>
+            <span class="tag">Management Skills</span>
+          </div>
+        </div>
+
+        <div class="skill-group reveal delay-2">
+          <h3>Interests</h3>
+          <div class="skill-tags">
+            <span class="tag tag--outline">🎸 Guitar</span>
+            <span class="tag tag--outline">👟 Sneaker Reselling</span>
+            <span class="tag tag--outline">📈 Trading Stocks</span>
+            <span class="tag tag--outline">⚽ Soccer</span>
+            <span class="tag tag--outline">🎵 Music</span>
+            <span class="tag tag--outline">💪 Fitness</span>
+            <span class="tag tag--outline">🧠 Marketing</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="contact section" id="contact">
+    <div class="container">
+      <div class="section-label">04 — Contact</div>
+      <div class="contact__inner reveal">
+        <h2 class="section-title">Let's connect.<br /><em>Don't hesitate.</em></h2>
+        <p>I'm always open to new opportunities, conversations about business and finance, or just a good chat. Reach out — I'd love to hear from you.</p>
+        <div class="contact__links">
+          <a href="mailto:your@email.com" class="btn btn--primary">✉ Send an Email</a>
+          <a href="https://linkedin.com" target="_blank" class="btn btn--ghost">LinkedIn →</a>
+        </div>
+        <p class="contact__location">📍 New Jersey</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <span>© 2025 Nehal Chawla</span>
+      <span>Built with purpose.</span>
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>
